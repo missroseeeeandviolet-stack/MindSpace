@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>MindSpace</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h2>☁ MindSpace</h2>
+    <p>A little space for a better day</p>
+  </header>
+
+<nav class="navigation">
+  <a href="#mood">Mood</a>
+  <a href="#relaxation">Relax</a>
+  <a href="#study">Study</a>
+  <a href="#habits">Habits</a>
+  <a href="#support">Help</a>
+</nav>
+  <main>
+
+    <section class="welcome">
+      <h1>Hello, there! 🌷</h1>
+      <p>Take a little moment for yourself.</p>
+    </section>
+
+    <section class="mood">
+      <h2>How are you feeling today?</h2>
+
+
+      <div class="moods">
+        <button onclick="selectMood('Happy 😊')">😊</button>
+        <button onclick="selectMood('Calm 😌')">😌</button>
+        <button onclick="selectMood('Okay 😐')">😐</button>
+        <button onclick="selectMood('Worried 😟')">😟</button>
+        <button onclick="selectMood('Tired 😴')">😴</button>
+      </div>
+
+      <p id="moodResult">
+        Choose an emoji for your check-in.
+      </p>
+    </section>
+
+<section class="relaxation">
+  <h2>🌿 Relaxation Corner</h2>
+<section class="relaxation" id="relaxation">
+  <p>Take a moment to slow down.</p>
+
+  <div class="breathing-circle" id="breathingCircle">
+    Breathe
+  </div>
+
+  <h3 id="breathingText">Ready when you are!</h3>
+
+  <p id="timer">01:00</p>
+
+  <div class="timer-buttons">
+    <button onclick="startRelaxation()">
+      Start
+    </button>
+
+    <button onclick="pauseRelaxation()">
+      Pause
+    </button>
+
+    <button onclick="resetRelaxation()">
+      Reset
+    </button>
+  </div>
+
+  <p class="relax-note">
+    Follow the gentle rhythm.
+    Stop whenever you feel uncomfortable.
+  </p>
+</section>
+
+<section class="study-planner" id="study">
+  <h2>📚 My Study Planner</h2>
+
+  <p>Plan your tasks, one step at a time.</p>
+
+  <input
+    type="text"
+    id="taskInput"
+    placeholder="Enter your study task..."
+  >
+
+  <button onclick="addTask()">Add Task +</button>
+
+  <h3>My Tasks</h3>
+
+  <ul id="taskList"></ul>
+
+  <p id="taskProgress">Completed: 0 / 0</p>
+
+</section>
+
+    <section class="features">
+      <h2>Explore MindSpace</h2>
+
+      <div class="cards">
+        <div class="card">
+          🌿
+          <h3>Relaxation</h3>
+          <p>Take a peaceful break.</p>
+        </div>
+
+        <div class="card">
+          📚
+          <h3>Study Planner</h3>
+          <p>Organise your study time.</p>
+        </div>
+
+        <div class="card">
+          ✨
+          <h3>Daily Positivity</h3>
+          <p>Find an encouraging thought.</p>
+        </div>
+
+        <div class="card">
+          🌻
+          <h3>Healthy Habits</h3>
+          <p>Build positive routines.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>MindSpace © 2026</p>
+    <p>Take care of yourself. 💜</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
+
+<section class="positivity">
+
+  <h2>✨ Daily Positivity</h2>
+
+  <p>A little reminder for your day.</p>
+
+  <div class="quote-box">
+    <p id="quoteText">
+      You are doing better than you think. 💜
+    </p>
+  </div>
+
+  <button onclick="newQuote()">
+    Give me a reminder ✨
+  </button>
+
+</section>
+
+<section class="habits">
+<section class="habits" id="habits">
+  <h2>🌻 Healthy Habits</h2>
+
+  <p>Little habits, better days.</p>
+
+  <div class="habit-list">
+
+    <label>
+      <input type="checkbox" onchange="updateHabits()">
+      Drink enough water 💧
+    </label>
+
+    <label>
+      <input type="checkbox" onchange="updateHabits()">
+      Take a screen break 📱
+    </label>
+
+    <label>
+      <input type="checkbox" onchange="updateHabits()">
+      Spend time outdoors 🌿
+    </label>
+
+    <label>
+      <input type="checkbox" onchange="updateHabits()">
+      Organise my study space 📚
+    </label>
+
+    <label>
+      <input type="checkbox" onchange="updateHabits()">
+      Make time for relaxation 🌸
+    </label>
+
+  </div>
+
+  <p id="habitProgress">
+    Completed: 0 / 5
+  </p>
+
+  <div class="progress-track">
+    <div id="progressBar"></div>
+  </div>
+
+</section>
+
+<section class="reflection">
+
+  <h2>📝 Reflection Corner</h2>
+
+  <p>Take a moment to reflect on your day.</p>
+
+  <textarea
+    id="journalInput"
+    placeholder="What was something good about today? What would you like to remember?"
+    rows="5"
+  ></textarea>
+
+  <button onclick="saveJournal()">
+    Save Reflection
+  </button>
+
+  <h3>My Reflections</h3>
+
+  <div id="journalEntries"></div>
+
+</section>
+
+<section class="support">
+<section class="support" id="support">
+  <h2>💜 Support & Help</h2>
+
+  <p>
+    You don't have to face everything alone.
+  </p>
+
+  <div class="support-card">
+    <h3>Talk to someone you trust</h3>
+
+    <p>
+      A parent, teacher, school counsellor,
+      or another trusted adult can listen
+      and help you find support.
+    </p>
+  </div>
+
+  <div class="support-card">
+    <h3>Need help as a child or teenager?</h3>
+
+    <p>
+      Child Helpline 1098 is available
+      24 hours a day in India.
+    </p>
+
+    <a href="tel:1098">
+      Call Child Helpline: 1098
+    </a>
+  </div>
+
+  <div class="support-card">
+    <h3>Emergency assistance</h3>
+
+    <p>
+      If someone is in immediate danger
+      in India, call 112.
+    </p>
+
+    <a href="tel:112">
+      Call Emergency: 112
+    </a>
+  </div>
+
+  <p class="support-note">
+    MindSpace is an educational wellbeing
+    project. It is not a substitute for
+    professional help.
+  </p>
+
+</section>
